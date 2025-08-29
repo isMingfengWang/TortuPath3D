@@ -1,0 +1,22 @@
+# TortuPath3D Dependencies
+# Core scientific computing
+numpy>=1.21.0
+matplotlib>=3.5.0
+
+# Progress bars
+tqdm>=4.64.0
+
+# Optional: For enhanced visualization (uncomment if needed)
+# plotly>=5.0.0
+# mayavi>=4.7.0
+
+# Development dependencies (for testing and linting)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+flake8>=5.0.0
+mypy>=0.991
+
+# Documentation
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
