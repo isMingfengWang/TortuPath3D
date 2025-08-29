@@ -275,7 +275,7 @@ If you use TortuPath3D in your research, please cite:
 ```bibtex
 @software{tortupath3d,
   title={TortuPath3D: A Tool for 3D Tortuosity Analysis in Porous Media},
-  author={Your Name},
+  author={Mingfeng Wang},
   year={2024},
   url={https://github.com/yourusername/tortupath3d},
   version={1.0.0}
